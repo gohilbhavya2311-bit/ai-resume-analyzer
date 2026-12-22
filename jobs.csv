@@ -1,0 +1,26 @@
+job_title,level,skills,description
+Data Analyst,Fresher,sql;excel;python;pandas;power bi;statistics;data visualization,"Analyse business data, build reports and dashboards and explain trends."
+Business Analyst,Fresher,sql;excel;power bi;communication;requirements gathering;statistics,Collect business requirements and turn data into recommendations.
+BI Developer,Junior,sql;power bi;tableau;excel;data visualization;etl,Design dashboards and data models for management reporting.
+Data Scientist,Junior,python;pandas;numpy;machine learning;statistics;scikit-learn;sql;data visualization,Explore data and build predictive models.
+Machine Learning Engineer,Junior,python;machine learning;scikit-learn;tensorflow;docker;git;sql,"Train, package and deploy machine learning models."
+Deep Learning Engineer,Junior,python;deep learning;tensorflow;keras;pytorch;computer vision;numpy,Build and tune neural networks for images and text.
+Computer Vision Engineer,Junior,python;computer vision;opencv;deep learning;pytorch;tensorflow,Develop image classification and object detection systems.
+NLP Engineer,Junior,python;nlp;machine learning;deep learning;transformers;pytorch,"Build text classification, search and language understanding features."
+Generative AI Developer,Fresher,python;generative ai;prompt engineering;llm;rag;streamlit;git,Build applications on large language models.
+Prompt Engineer,Fresher,prompt engineering;generative ai;llm;python;communication,"Design, test and improve prompts for AI products."
+AI Application Developer,Fresher,python;machine learning;generative ai;streamlit;flask;git,Turn AI models into working web applications.
+Data Engineer,Junior,python;sql;etl;spark;aws;docker;git,Build reliable data pipelines and warehouses.
+MLOps Engineer,Junior,python;docker;kubernetes;aws;git;linux;machine learning,"Automate training, deployment and monitoring of models."
+Python Developer,Fresher,python;flask;django;sql;git;rest api,Write and maintain back-end services in Python.
+Backend Developer,Fresher,java;python;node.js;sql;rest api;git;mongodb,"Design server logic, databases and APIs."
+Frontend Developer,Fresher,html;css;javascript;react;git,Build responsive user interfaces for websites.
+Full Stack Developer,Fresher,html;css;javascript;react;node.js;mongodb;sql;git;rest api,Develop both the front end and back end of web applications.
+Java Developer,Fresher,java;spring;sql;git;rest api;data structures,Build enterprise applications in Java.
+Software Engineer,Fresher,data structures;algorithms;java;c++;python;git;sql,"Design, code and test software products."
+Cloud Engineer,Junior,aws;azure;linux;docker;kubernetes;networking,Set up and run cloud infrastructure.
+DevOps Engineer,Junior,linux;docker;kubernetes;git;ci/cd;aws;python,"Automate builds, releases and infrastructure."
+Cybersecurity Analyst,Junior,networking;linux;cybersecurity;python,Monitor systems and investigate security incidents.
+QA Test Engineer,Fresher,testing;selenium;python;java;sql;git,Write manual and automated tests to catch defects.
+Android Developer,Fresher,java;kotlin;android;rest api;git,Build and maintain Android applications.
+UI UX Designer,Fresher,figma;ui design;communication;html;css,Research users and design app and web screens.
